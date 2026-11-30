@@ -9,6 +9,20 @@ header-includes:
 
 These selected publications provide the empirical and methodological foundations of my research programme, connecting field ecology, environmental stress biology, molecular responses and reproducible analysis with broader questions about biological organisation, function and resilience.
 
+## Research output and citation record
+
+```{=html}
+<section class="scholar-record" lang="en">
+  <p>Google Scholar: <strong data-metric="citations">168</strong> citations · h-index <strong data-metric="h_index">6</strong> · i10-index <strong data-metric="i10_index">6</strong>.</p>
+  <figure>
+    <img data-scholar-chart src="/miloes114-academic-cv/citations-trend.svg" alt="Annual citations and an exploratory linear trend" style="width:100%;max-width:680px;height:auto" hidden>
+    <figcaption class="photo-caption" data-scholar-caption>Google Scholar snapshot: 30 November 2026. Annual citation values are approximate; the linear trend is exploratory, not a forecast. The current year is incomplete and excluded from the fit.</figcaption>
+  </figure>
+  <p><a href="https://scholar.google.com/citations?user=MZuNEEoAAAAJ&amp;hl=en">Google Scholar</a> · <a href="/miloes114-academic-cv/Camilo_Escobar_Sierra_Academic_CV.pdf">Academic CV (PDF)</a><span data-publication-link hidden> · <a href="/miloes114-academic-cv/Camilo_Escobar_Sierra_Publication_List.pdf">Full publication list (PDF)</a></span></p>
+</section>
+<script src="/assets/js/scholar-record.js" defer></script>
+```
+
 ## Selected peer-reviewed publications
 
 ::: {.publication-showcase}
