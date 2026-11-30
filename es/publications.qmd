@@ -12,7 +12,7 @@ Estas publicaciones seleccionadas aportan las bases empíricas y metodológicas 
 
 ## Producción científica y citas
 
-Este es un reflejo de mi producción científica y del alcance de mi trabajo hasta la fecha. A medida que desarrollo mi programa de investigación independiente, aspiro a consolidar esta trayectoria y ampliar el alcance de mi trabajo mediante la investigación colaborativa, los recursos científicos abiertos y las contribuciones a las ciencias ambientales. La tendencia de citas proyectada sirve como referencia exploratoria para esta aspiración, más que como una predicción del impacto futuro.
+Aquí presento mi producción científica actual, cómo ha evolucionado su alcance a lo largo del tiempo y hasta dónde aspiro a llevarla en los próximos años. La proyección de la tendencia de citas me sirve como referencia personal para mi desarrollo como investigador.
 
 ```{=html}
 <section class="scholar-record" lang="es">
