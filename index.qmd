@@ -103,7 +103,7 @@ An open-source tool that helps researchers interpret changes in gene activity, p
 :::
 
 ::: {.project-mini}
-**Holtemme Gammarus Ecotoxicogenomics**  
+**Holtemme _Gammarus_ Ecotoxicogenomics**  
 A reproducible analysis connecting pollutant mixtures in a river with changes in gene activity and biological networks in the freshwater amphipod *Gammarus pulex*.
 
 [GitHub](https://github.com/miloes114/holtemme-gammarus-ecotoxicogenomics)
