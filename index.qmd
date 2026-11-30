@@ -21,7 +21,7 @@ My research explores how biological processes work together under environmental 
 I combine field studies, molecular biology and computational approaches, drawing on my experience with aquatic organisms and ecosystems to investigate questions that extend across biological scales.
 
 [Explore the research](research.qmd){.btn .btn-primary}
-[Academic CV](https://camiloescobarsierra.com/miloes114-academic-cv/Camilo_Escobar_Sierra_Academic_CV.pdf){.btn .btn-outline-secondary}
+[Academic CV](https://camiloescobarsierra.com/miloes114-academic-cv/Camilo_Escobar_Sierra_Academic_CV_v2.pdf){.btn .btn-outline-secondary}
 :::
 
 ::: {.hero-side}
@@ -131,4 +131,4 @@ My research began with field studies of fish and freshwater ecosystems in Colomb
 
 Current project updates, conference activity and work in progress are shared through professional channels.
 
-[LinkedIn](https://www.linkedin.com/in/camilo-escobar-sierra-a17973116/) · [GitHub](https://github.com/miloes114) · [Academic CV](https://camiloescobarsierra.com/miloes114-academic-cv/Camilo_Escobar_Sierra_Academic_CV.pdf)
+[LinkedIn](https://www.linkedin.com/in/camilo-escobar-sierra-a17973116/) · [GitHub](https://github.com/miloes114) · [Academic CV](https://camiloescobarsierra.com/miloes114-academic-cv/Camilo_Escobar_Sierra_Academic_CV_v2.pdf)
