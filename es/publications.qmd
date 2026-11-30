@@ -19,7 +19,7 @@ Estas publicaciones seleccionadas aportan las bases empíricas y metodológicas 
     <img data-scholar-chart src="/miloes114-academic-cv/citations-trend.svg" alt="Citas anuales y tendencia lineal exploratoria" style="width:100%;max-width:680px;height:auto" hidden>
     <figcaption class="photo-caption" data-scholar-caption>Datos de Google Scholar: 30 de noviembre de 2026. Los recuentos anuales son aproximados; la tendencia lineal es exploratoria, no una predicción. El año en curso está incompleto y se excluye del ajuste.</figcaption>
   </figure>
-  <p><a href="https://scholar.google.com/citations?user=MZuNEEoAAAAJ&amp;hl=en">Google Scholar</a> · <a href="/miloes114-academic-cv/Camilo_Escobar_Sierra_Academic_CV_v2.pdf">CV académico (PDF)</a><span data-publication-link hidden> · <a href="/miloes114-academic-cv/Camilo_Escobar_Sierra_Publication_List.pdf">Lista completa de publicaciones (PDF)</a></span></p>
+  <p><a href="https://scholar.google.com/citations?user=MZuNEEoAAAAJ&amp;hl=en">Google Scholar</a> · <a href="/miloes114-academic-cv/Camilo_Escobar_Sierra_Academic_CV_v2.pdf">CV académico (PDF)</a><span data-publication-link> · <a href="/miloes114-academic-cv/Camilo_Escobar_Sierra_Publication_List.pdf">Lista completa de publicaciones (PDF)</a></span></p>
 </section>
 <script src="/assets/js/scholar-record.js" defer></script>
 ```
@@ -160,6 +160,8 @@ Un compendio de investigación reproducible y versionado que integra química am
 ---
 
 ## Registro completo de publicaciones
+
+[Descargar lista completa de publicaciones (PDF)](/miloes114-academic-cv/Camilo_Escobar_Sierra_Publication_List.pdf)
 
 Para consultar la lista completa:
 
