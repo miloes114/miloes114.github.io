@@ -27,7 +27,7 @@ R · RNA-seq · GO enrichment · non-model organisms · reproducibility
 :::
 
 ::: {.project-card}
-### Holtemme Gammarus Ecotoxicogenomics
+### Holtemme *Gammarus* Ecotoxicogenomics
 
 **Problem:** Relating environmental micropollutant mixtures to molecular responses in wild *Gammarus pulex* across a river gradient.
 
@@ -44,7 +44,7 @@ field ecotoxicology · RNA-seq · environmental chemistry · WGCNA · research c
 ## Non-model organism workflows and resources
 ::: {.project-grid}
 ::: {.project-card}
-### Cottus Genomics
+### *Cottus* Genomics
 
 **Problem:** Building genome and transcriptome resources for European sculpins.
 
