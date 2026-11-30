@@ -10,6 +10,20 @@ header-includes:
 
 Estas publicaciones seleccionadas aportan las bases empíricas y metodológicas de mi programa de investigación y conectan la ecología de campo, la biología del estrés ambiental, las respuestas moleculares y el análisis reproducible con preguntas más amplias sobre organización biológica, función y resiliencia.
 
+## Producción científica y citas
+
+```{=html}
+<section class="scholar-record" lang="es">
+  <p>Google Scholar: <strong data-metric="citations">168</strong> citas · índice h <strong data-metric="h_index">6</strong> · índice i10 <strong data-metric="i10_index">6</strong>.</p>
+  <figure>
+    <img data-scholar-chart src="/miloes114-academic-cv/citations-trend.svg" alt="Citas anuales y tendencia lineal exploratoria" style="width:100%;max-width:680px;height:auto" hidden>
+    <figcaption class="photo-caption" data-scholar-caption>Datos de Google Scholar: 30 de noviembre de 2026. Los recuentos anuales son aproximados; la tendencia lineal es exploratoria, no una predicción. El año en curso está incompleto y se excluye del ajuste.</figcaption>
+  </figure>
+  <p><a href="https://scholar.google.com/citations?user=MZuNEEoAAAAJ&amp;hl=en">Google Scholar</a> · <a href="/miloes114-academic-cv/Camilo_Escobar_Sierra_Academic_CV.pdf">CV académico (PDF)</a><span data-publication-link hidden> · <a href="/miloes114-academic-cv/Camilo_Escobar_Sierra_Publication_List.pdf">Lista completa de publicaciones (PDF)</a></span></p>
+</section>
+<script src="/assets/js/scholar-record.js" defer></script>
+```
+
 ## Publicaciones seleccionadas revisadas por pares
 
 ::: {.publication-showcase}
