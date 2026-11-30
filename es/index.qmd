@@ -22,7 +22,7 @@ Mi investigación explora cómo trabajan conjuntamente los procesos biológicos 
 Combino estudios de campo, biología molecular y enfoques computacionales. Mi experiencia con organismos y ecosistemas acuáticos me permite investigar preguntas que abarcan distintas escalas biológicas.
 
 [Explorar la investigación](research.qmd){.btn .btn-primary}
-[CV académico](https://camiloescobarsierra.com/miloes114-academic-cv/Camilo_Escobar_Sierra_Academic_CV.pdf){.btn .btn-outline-secondary}
+[CV académico](https://camiloescobarsierra.com/miloes114-academic-cv/Camilo_Escobar_Sierra_Academic_CV_v2.pdf){.btn .btn-outline-secondary}
 :::
 
 ::: {.hero-side}
@@ -132,4 +132,4 @@ Mi investigación comenzó con estudios de campo sobre peces y ecosistemas de ag
 
 Comparto avances de proyectos, actividad en congresos y trabajo en curso a través de mis perfiles profesionales.
 
-[LinkedIn](https://www.linkedin.com/in/camilo-escobar-sierra-a17973116/) · [GitHub](https://github.com/miloes114) · [CV académico](https://camiloescobarsierra.com/miloes114-academic-cv/Camilo_Escobar_Sierra_Academic_CV.pdf)
+[LinkedIn](https://www.linkedin.com/in/camilo-escobar-sierra-a17973116/) · [GitHub](https://github.com/miloes114) · [CV académico](https://camiloescobarsierra.com/miloes114-academic-cv/Camilo_Escobar_Sierra_Academic_CV_v2.pdf)
