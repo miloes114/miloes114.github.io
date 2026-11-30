@@ -11,7 +11,7 @@ These selected publications provide the empirical and methodological foundations
 
 ## Research output and citation record
 
-This is a snapshot of my research output and its reach so far. As I develop my independent research programme, I aim to build on this record and broaden the reach of my work through collaborative research, open scientific resources and contributions to environmental science. The projected citation trend is an exploratory reference for this ambition, rather than a prediction of future impact.
+This is an overview of my current research output, how its reach has evolved over time and where I aspire to take it in the coming years. The projected citation trend serves as a personal reference for my development as a researcher.
 
 ```{=html}
 <section class="scholar-record" lang="en">
