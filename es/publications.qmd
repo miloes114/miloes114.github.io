@@ -12,6 +12,8 @@ Estas publicaciones seleccionadas aportan las bases empíricas y metodológicas 
 
 ## Producción científica y citas
 
+Este es un reflejo de mi producción científica y del alcance de mi trabajo hasta la fecha. A medida que desarrollo mi programa de investigación independiente, aspiro a consolidar esta trayectoria y ampliar el alcance de mi trabajo mediante la investigación colaborativa, los recursos científicos abiertos y las contribuciones a las ciencias ambientales. La tendencia de citas proyectada sirve como referencia exploratoria para esta aspiración, más que como una predicción del impacto futuro.
+
 ```{=html}
 <section class="scholar-record" lang="es">
   <p>Google Scholar: <strong data-metric="citations">168</strong> citas · índice h <strong data-metric="h_index">6</strong> · índice i10 <strong data-metric="i10_index">6</strong>.</p>
