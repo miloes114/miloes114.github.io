@@ -11,6 +11,8 @@ These selected publications provide the empirical and methodological foundations
 
 ## Research output and citation record
 
+This is a snapshot of my research output and its reach so far. As I develop my independent research programme, I aim to build on this record and broaden the reach of my work through collaborative research, open scientific resources and contributions to environmental science. The projected citation trend is an exploratory reference for this ambition, rather than a prediction of future impact.
+
 ```{=html}
 <section class="scholar-record" lang="en">
   <p>Google Scholar: <strong data-metric="citations">168</strong> citations · h-index <strong data-metric="h_index">6</strong> · i10-index <strong data-metric="i10_index">6</strong>.</p>
