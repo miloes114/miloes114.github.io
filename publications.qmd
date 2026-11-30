@@ -18,7 +18,7 @@ These selected publications provide the empirical and methodological foundations
     <img data-scholar-chart src="/miloes114-academic-cv/citations-trend.svg" alt="Annual citations and an exploratory linear trend" style="width:100%;max-width:680px;height:auto" hidden>
     <figcaption class="photo-caption" data-scholar-caption>Google Scholar snapshot: 30 November 2026. Annual citation values are approximate; the linear trend is exploratory, not a forecast. The current year is incomplete and excluded from the fit.</figcaption>
   </figure>
-  <p><a href="https://scholar.google.com/citations?user=MZuNEEoAAAAJ&amp;hl=en">Google Scholar</a> · <a href="/miloes114-academic-cv/Camilo_Escobar_Sierra_Academic_CV_v2.pdf">Academic CV (PDF)</a><span data-publication-link hidden> · <a href="/miloes114-academic-cv/Camilo_Escobar_Sierra_Publication_List.pdf">Full publication list (PDF)</a></span></p>
+  <p><a href="https://scholar.google.com/citations?user=MZuNEEoAAAAJ&amp;hl=en">Google Scholar</a> · <a href="/miloes114-academic-cv/Camilo_Escobar_Sierra_Academic_CV_v2.pdf">Academic CV (PDF)</a><span data-publication-link> · <a href="/miloes114-academic-cv/Camilo_Escobar_Sierra_Publication_List.pdf">Full publication list (PDF)</a></span></p>
 </section>
 <script src="/assets/js/scholar-record.js" defer></script>
 ```
@@ -150,7 +150,7 @@ An open molecular resource described in the *Scientific Data* article above. The
 
 ## Research compendia
 
-### Holtemme Gammarus ecotoxicogenomics research compendium
+### Holtemme *Gammarus* ecotoxicogenomics research compendium
 
 A versioned reproducible research compendium integrating environmental chemistry, RNA-seq, functional interpretation, and network analysis.
 
@@ -159,6 +159,8 @@ A versioned reproducible research compendium integrating environmental chemistry
 ---
 
 ## Full publication record
+
+[Download full publication list (PDF)](/miloes114-academic-cv/Camilo_Escobar_Sierra_Publication_List.pdf)
 
 For the complete publication list:
 
